@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "tarot-cpm-plugin",
+  "version": "1.0.0",
+  "name": "Tarot CPM Plugin",
+  "description": "Extensão para Custom Player Models (CPM) que integra sorteios de cartas de Tarot com animações automáticas. Desenvolvido para imersão em Roleplay.",
+  "authors": [
+    {
+      "name": "Virto",
+      "contact": {
+        "discord": "https://discord.com/users/475501965518831637"
+      }
+    }
+  ],
+  "contact": {
+    "discord": "https://discord.com/users/475501965518831637"
+  },
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "main": [],
+    "client": [
+      "com.virto.tarotplugin.Tarot"
+    ],
+    "cpmapi": [
+      "com.virto.tarotplugin.CPMAPI"
+    ]
+  },
+  "mixins": [
+    "tarot-plugin.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.21.4",
+    "fabric-api": "*",
+    "cpm": "*"
+  }
+}
